@@ -46,7 +46,7 @@ function run() {
 
         case 8:
           _context.next = 10;
-          return regeneratorRuntime.awrap(page["goto"]("https://project1-react-app.vercel.app", {
+          return regeneratorRuntime.awrap(page["goto"]("https://portfolio-react-frontend-9vqc.onrender.com/", {
             waitUntil: "networkidle2"
           }));
 
